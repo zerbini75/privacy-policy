@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad — Flamenco-WSP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FAFAF8;
+            --text: #1A1A1A;
+            --muted: #6B6B6B;
+            --accent: #2D5BE3;
+            --border: #E5E5E3;
+            --card-bg: #FFFFFF;
+            --max-w: 720px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 16px;
+            padding: 0 20px;
+        }
+        .container {
+            max-width: var(--max-w);
+            margin: 0 auto;
+            padding: 60px 0 80px;
+        }
+        .lang-switch {
+            text-align: right;
+            padding: 20px 0 0;
+            max-width: var(--max-w);
+            margin: 0 auto;
+        }
+        .lang-switch a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .lang-switch a:hover { text-decoration: underline; }
+        header {
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--border);
+        }
+        header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2.2rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+        header .subtitle {
+            color: var(--muted);
+            font-size: 15px;
+        }
+        header .app-name {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-top: 12px;
+            letter-spacing: 0.03em;
+        }
+        h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.35rem;
+            font-weight: 400;
+            margin: 40px 0 16px;
+            letter-spacing: -0.01em;
+        }
+        p { margin-bottom: 14px; }
+        ul {
+            margin: 8px 0 16px 24px;
+            list-style: disc;
+        }
+        li {
+            margin-bottom: 6px;
+            line-height: 1.6;
+        }
+        .highlight-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+        .contact-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 24px;
+            margin-top: 32px;
+        }
+        .contact-box strong { display: block; margin-bottom: 8px; }
+        a { color: var(--accent); }
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.7rem; }
+            h2 { font-size: 1.15rem; }
+            body { font-size: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="lang-switch">
+        <a href="privacy-policy-en.html">🇬🇧 English version</a>
+    </div>
+    <div class="container">
+        <header>
+            <h1>Política de Privacidad</h1>
+            <p class="subtitle">Última actualización: 12 de febrero de 2026</p>
+            <span class="app-name">FLAMENCO-WSP</span>
+        </header>
+
+        <h2>1. Introducción</h2>
+        <p><strong>Agencia IA y Automatización</strong> ("nosotros", "nuestro") opera la aplicación <strong>Flamenco-WSP</strong> (la "Aplicación"), que se integra con las plataformas de Meta (Facebook, Instagram, Messenger y WhatsApp Business) a través de la Graph API y la Marketing API de Meta.</p>
+        <p>Esta política de privacidad describe cómo recopilamos, usamos, almacenamos y protegemos la información obtenida a través de estas integraciones, en cumplimiento con las <a href="https://developers.facebook.com/terms/dfc_platform_terms/" target="_blank">Condiciones de la Plataforma de Meta</a> y la <a href="https://developers.facebook.com/devpolicy/" target="_blank">Política para Desarrolladores de Meta</a>.</p>
+
+        <h2>2. Información que recopilamos</h2>
+        <p>A través de nuestra integración con las APIs de Meta, podemos acceder y procesar los siguientes tipos de información:</p>
+
+        <div class="highlight-box">
+            <p><strong>Datos de cuentas publicitarias (Marketing API):</strong></p>
+            <ul>
+                <li>Métricas de rendimiento de campañas, conjuntos de anuncios y anuncios (impresiones, alcance, clics, gasto, conversiones)</li>
+                <li>Nombres e identificadores de campañas publicitarias</li>
+                <li>Datos agregados y anonimizados de audiencias</li>
+            </ul>
+
+            <p><strong>Datos de páginas de Facebook:</strong></p>
+            <ul>
+                <li>Métricas de rendimiento de la página (alcance, engagement, seguidores)</li>
+                <li>Información pública de la página</li>
+            </ul>
+
+            <p><strong>Datos de Instagram Business:</strong></p>
+            <ul>
+                <li>Métricas de cuenta (seguidores, alcance, impresiones)</li>
+                <li>Métricas de publicaciones individuales (likes, comentarios, guardados, compartidos)</li>
+                <li>Información demográfica agregada de audiencia</li>
+            </ul>
+
+            <p><strong>Datos de WhatsApp Business:</strong></p>
+            <ul>
+                <li>Métricas de mensajería (enviados, entregados, leídos)</li>
+                <li>Estadísticas de conversaciones</li>
+                <li>No accedemos al contenido de los mensajes</li>
+            </ul>
+
+            <p><strong>Datos de Messenger:</strong></p>
+            <ul>
+                <li>Métricas de interacción con la página</li>
+                <li>Estadísticas de mensajería de la página</li>
+            </ul>
+        </div>
+
+        <h2>3. Cómo usamos la información</h2>
+        <p>Utilizamos los datos recopilados exclusivamente para los siguientes fines:</p>
+        <ul>
+            <li>Generar reportes de rendimiento publicitario y orgánico para los titulares de las cuentas</li>
+            <li>Proporcionar análisis y métricas consolidadas a través de nuestros dashboards internos</li>
+            <li>Enviar reportes automáticos por email o WhatsApp a los titulares autorizados de las cuentas</li>
+            <li>Mejorar nuestros servicios de automatización y análisis</li>
+        </ul>
+
+        <div class="highlight-box">
+            <p><strong>No utilizamos los datos para:</strong></p>
+            <ul>
+                <li>Vender, licenciar, alquilar o transferir datos a terceros</li>
+                <li>Crear perfiles de usuarios con fines de discriminación</li>
+                <li>Publicidad dirigida más allá del alcance de los servicios contratados</li>
+                <li>Vigilancia de ningún tipo</li>
+                <li>Entrenar modelos de inteligencia artificial con datos personales de usuarios</li>
+            </ul>
+        </div>
+
+        <h2>4. Base legal para el tratamiento</h2>
+        <p>Procesamos los datos bajo las siguientes bases legales:</p>
+        <ul>
+            <li><strong>Consentimiento:</strong> Los titulares de cuentas autorizan explícitamente la conexión de sus cuentas de Meta con nuestra aplicación</li>
+            <li><strong>Ejecución de contrato:</strong> El procesamiento es necesario para prestar los servicios contratados de análisis y reportes</li>
+            <li><strong>Interés legítimo:</strong> Mejora de nuestros servicios y seguridad de la plataforma</li>
+        </ul>
+
+        <h2>5. Almacenamiento y seguridad</h2>
+        <p>Los datos se almacenan en bases de datos seguras con las siguientes medidas de protección:</p>
+        <ul>
+            <li>Acceso restringido mediante credenciales seguras y autenticación</li>
+            <li>Los tokens de acceso a Meta se almacenan de forma segura y no se comparten</li>
+            <li>Conexiones cifradas (HTTPS/SSL) para todas las comunicaciones con las APIs de Meta</li>
+            <li>Acceso limitado al personal autorizado de Agencia IA y Automatización</li>
+            <li>Monitoreo de accesos y registro de actividad</li>
+        </ul>
+
+        <h2>6. Retención de datos</h2>
+        <p>Conservamos los datos de métricas de acuerdo con los siguientes criterios:</p>
+        <ul>
+            <li>Los datos de métricas se retienen mientras el titular de la cuenta mantenga activa la conexión con nuestra aplicación</li>
+            <li>Al desconectar una cuenta, los datos asociados se eliminan dentro de los 90 días siguientes</li>
+            <li>Los tokens de acceso se revocan inmediatamente al desconectar una cuenta</li>
+            <li>Los datos agregados y anonimizados pueden conservarse con fines estadísticos</li>
+        </ul>
+
+        <h2>7. Compartición de datos con terceros</h2>
+        <p><strong>No compartimos datos de usuarios con terceros</strong>, excepto en los siguientes casos:</p>
+        <ul>
+            <li>Cuando sea requerido por ley o por una orden judicial</li>
+            <li>Con proveedores de infraestructura necesarios para operar el servicio (hosting), bajo acuerdos de confidencialidad</li>
+            <li>Con el consentimiento expreso del titular de la cuenta</li>
+        </ul>
+
+        <h2>8. Derechos del usuario</h2>
+        <p>Los titulares de las cuentas conectadas tienen derecho a:</p>
+        <ul>
+            <li><strong>Acceso:</strong> Solicitar una copia de los datos almacenados sobre sus cuentas</li>
+            <li><strong>Rectificación:</strong> Corregir datos inexactos</li>
+            <li><strong>Eliminación:</strong> Solicitar la eliminación de sus datos de nuestros sistemas</li>
+            <li><strong>Desconexión:</strong> Revocar el acceso de nuestra aplicación a sus cuentas de Meta en cualquier momento</li>
+            <li><strong>Portabilidad:</strong> Solicitar una exportación de sus datos en formato legible</li>
+        </ul>
+        <p>Para ejercer cualquiera de estos derechos, contactanos a través de los datos indicados al final de esta política.</p>
+
+        <h2>9. Solicitudes de derechos de sujetos de datos</h2>
+        <p>En caso de recibir una solicitud de Meta relacionada con los derechos de un sujeto de datos, nos comprometemos a procesarla de manera oportuna y a notificar a los titulares de cuentas afectados según corresponda.</p>
+
+        <h2>10. Cookies y tecnologías de seguimiento</h2>
+        <p>Nuestra aplicación no utiliza cookies de seguimiento ni tecnologías similares para rastrear a los usuarios fuera de nuestro servicio. Utilizamos únicamente las APIs de Meta de manera server-to-server.</p>
+
+        <h2>11. Menores de edad</h2>
+        <p>Nuestros servicios no están dirigidos a menores de 18 años. No recopilamos intencionalmente información de menores de edad. Si tomamos conocimiento de que hemos recopilado datos de un menor, procederemos a eliminarlos inmediatamente.</p>
+
+        <h2>12. Cambios a esta política</h2>
+        <p>Podemos actualizar esta política de privacidad periódicamente. Notificaremos cualquier cambio material publicando la nueva política en esta misma URL y actualizando la fecha de "última actualización". El uso continuado de la aplicación después de dichos cambios constituye la aceptación de la política actualizada.</p>
+
+        <h2>13. Eliminación de datos</h2>
+        <p>Para solicitar la eliminación de tus datos, podés:</p>
+        <ul>
+            <li>Desconectar tu cuenta de Meta desde la configuración de tu cuenta de Facebook/Instagram (Configuración → Apps y sitios web → Flamenco-WSP → Eliminar)</li>
+            <li>Contactarnos directamente al email indicado abajo</li>
+        </ul>
+        <p>Procesaremos las solicitudes de eliminación dentro de los 30 días hábiles siguientes a la recepción.</p>
+
+        <div class="contact-box">
+            <strong>14. Contacto</strong>
+            <p>Si tenés preguntas sobre esta política de privacidad o sobre el tratamiento de tus datos, podés contactarnos:</p>
+            <p>
+                <strong>Agencia IA y Automatización</strong><br>
+                Email: <a href="mailto:contacto@altoqueperroviedma.com">contacto@altoqueperroviedma.com</a><br>
+                Ubicación: Argentina
+            </p>
+        </div>
+
+        <footer>
+            <p>© 2026 Agencia IA y Automatización. Todos los derechos reservados.</p>
+            <p>Esta política cumple con las <a href="https://developers.facebook.com/terms/dfc_platform_terms/" target="_blank">Condiciones de la Plataforma de Meta</a>, la <a href="https://developers.facebook.com/devpolicy/" target="_blank">Política para Desarrolladores</a> y las leyes de protección de datos aplicables en la República Argentina (Ley 25.326).</p>
+        </footer>
+    </div>
+</body>
+</html>
